@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  color-scheme: light;
+  --color-bg: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-text: #17191c;
+  --color-muted: #5d6570;
+  --color-border: #dfe3e7;
+  --color-accent: #234a68;
+  --font-heading: "Manrope", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --content-width: 72rem;
+  --radius: 0.5rem;
+  --transition: 180ms ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--color-bg); color: var(--color-text); font: 400 1rem/1.65 var(--font-body); }
+main { width: min(100% - 2rem, var(--content-width)); margin-inline: auto; flex: 1; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+.skip-link { position: absolute; top: 0.75rem; left: 0.75rem; z-index: 10; padding: 0.6rem 0.9rem; transform: translateY(-160%); background: var(--color-text); color: white; border-radius: var(--radius); }
+.skip-link:focus { transform: translateY(0); }
+.site-header, .site-footer { width: min(100% - 2rem, var(--content-width)); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.site-header { border-bottom: 1px solid var(--color-border); }
+.site-brand { font: 800 0.95rem var(--font-heading); letter-spacing: 0.08em; text-decoration: none; }
+.site-header nav { display: flex; gap: 1.25rem; }
+.site-header nav a { color: var(--color-muted); text-decoration: none; }
+.site-header nav a:hover { color: var(--color-text); }
+.site-footer { border-top: 1px solid var(--color-border); color: var(--color-muted); font-size: 0.875rem; }
+.hero { padding-block: clamp(5rem, 12vw, 9rem); }
+.eyebrow { color: var(--color-accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; }
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.12; letter-spacing: -0.04em; }
+h1 { max-width: 14ch; margin-block: 1rem; font-size: clamp(2.8rem, 8vw, 6.5rem); }
+.hero-copy { max-width: 42rem; color: var(--color-muted); font-size: clamp(1rem, 2vw, 1.2rem); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
