@@ -1,6 +1,7 @@
 # JET BLUE — Astro starter
 
-A clean, reusable Astro foundation for new static-site projects. Keep this repository framework-level and brand-neutral; project-specific identity, copy, services, integrations, and legal content belong in the destination project.
+A clean, reusable Astro foundation for new static-site projects. 
+
 
 ## Getting started
 
